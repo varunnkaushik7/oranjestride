@@ -3,54 +3,411 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OranjeStride — Stride into Decision Intelligence</title>
-  <meta name="description" content="India's premier Generative AI & Data Science training consultancy. From data to decisions. From decisions to outcomes." />
-
-  <!-- Canonical: the live site is https://www.oranjestride.com (the apex 301s
-       to www) — keeps Vercel previews from being indexed as duplicates. -->
-  <link rel="canonical" href="https://www.oranjestride.com/" />
-
-  <!-- Favicons -->
-  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon-16.png" />
-  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
-
-  <!-- Open Graph / Twitter social share.
-       NOTE: og:url and image URLs must be ABSOLUTE — update the domain below
-       to your live site if it isn't https://oranjestride.com. -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="OranjeStride" />
-  <meta property="og:title" content="OranjeStride — Stride into Decision Intelligence" />
-  <meta property="og:description" content="India's premier Generative AI & Data Science training consultancy. From data to decisions. From decisions to outcomes." />
-  <meta property="og:url" content="https://www.oranjestride.com/" />
-  <meta property="og:image" content="https://www.oranjestride.com/img/og-cover.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OranjeStride — Stride into Decision Intelligence" />
-  <meta name="twitter:description" content="India's premier Generative AI & Data Science training consultancy." />
-  <meta name="twitter:image" content="https://www.oranjestride.com/img/og-cover.jpg" />
-
-  <!-- Start the hero mascot download at t=0 (high priority) so the sculpt is
-       ready when the loader opens, instead of queuing behind the intro videos
-       and popping in seconds later. -->
-  <link rel="preload" href="./models/mascot.glb" as="fetch" crossorigin="anonymous" fetchpriority="high" />
-
-  <!-- Analytics: Plausible — privacy-first, cookieless, GDPR-friendly.
-       REQUIRES a Plausible account with this domain added to collect data.
-       Change data-domain to your live domain, or swap this line for your
-       preferred provider (GA4 / Umami / Fathom). Remove to disable. -->
-  <script defer data-domain="oranjestride.com" src="https://plausible.io/js/script.js"></script>
-
-  <!-- Fonts: Space Grotesk (display) + Inter (body), per §1 stack -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="./assets/index-ChlgxSny.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BqgQeCM7.css">
+  <title>OranjeStride · AI Skilling, DataStride and AI Consulting</title>
+  <meta name="claude:search" content="A dark, 3D company website for an AI training and consulting firm. Visitors meet a running mascot, switch between three businesses, watch an AI coworker open up as four glowing glass layers on scroll, and send an enquiry. Orange and navy with cyan accents." />
+  <meta name="description" content="OranjeStride puts AI to work for professionals in three ways: AI Skilling courses built for your profession, DataStride for learning generative AI, Python and SQL in the browser, and AI Consulting that builds AI coworkers for your workflows." />
+  <meta name="theme-color" content="#060a12" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="preload" as="image" href="./img/marut-hero.webp" />
+  <script type="module" crossorigin src="./assets/index-C3UoPbfS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DSu0d5pK.css">
 </head>
 <body>
-  <!-- Everything is composed by src/main.js into #app -->
-  <div id="app"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <a class="nav__brand" href="#top" aria-label="OranjeStride home"><img src="./img/logo-cream.webp" alt="OranjeStride" width="150" height="44" /></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#skilling">AI Skilling</a>
+      <a href="#datastride">DataStride</a>
+      <a href="#consulting">AI Consulting</a>
+      <a href="#award">Award</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav__ds" href="https://datastride.oranjestride.com/" target="_blank" rel="noopener" aria-label="Open DataStride, opens in a new tab"><i></i>DataStride <span aria-hidden="true">&#8599;</span></a>
+    <a class="btn btn--orange btn--sm nav__cta" href="#contact"><span class="l">Talk to an expert</span><span class="s">Contact</span></a>
+    <button class="nav__menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <canvas class="hero__gl" aria-hidden="true"></canvas>
+  <div class="hero__vignette" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="chip" data-in><span class="dot"></span>AI partner for professionals</p>
+      <h1 class="hero__title" data-in>
+        <span class="line">Stride into</span>
+        <span class="line o">decision</span>
+        <span class="line o">intelligence<i>.</i></span>
+      </h1>
+      <p class="hero__lede" data-in>We help professionals put AI to work, in <b>three ways</b>: we train your people, we give them a browser studio to practise in, and we build AI coworkers for their daily work.</p>
+      <div class="hero__cta" data-in>
+        <a class="btn btn--orange" href="#businesses">See our three businesses <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#contact">Talk to an expert</a>
+      </div>
+      <ul class="hero__proof" data-in>
+        <li><b>2,000+</b> professionals trained</li>
+        <li><b>World AI Summit 2026</b> award winner</li>
+      </ul>
+    </div>
+    <div class="hero__stage" aria-hidden="true">
+      <div class="hero__halo"></div>
+      <div class="orbit" id="orbit">
+        <span class="orbit__tag" style="--c:#ff6a00">AI Skilling</span>
+        <span class="orbit__tag" style="--c:#00C8FE">DataStride</span>
+        <span class="orbit__tag" style="--c:#f5efe6">AI Consulting</span>
+      </div>
+      <img class="hero__marut" src="./img/marut-hero.webp" alt="" width="999" height="1375" />
+      <div class="hero__floor"></div>
+      <div class="hero__ring"><i></i><i></i></div>
+    </div>
+  </div>
+
+  <div class="wrap hero__tiles" id="businesses">
+    <p class="kicker">One company · three businesses</p>
+    <div class="tiles">
+      <a class="tile" href="#skilling" style="--c:#ff6a00">
+        <span class="tile__n">01</span>
+        <span class="tile__t">AI Skilling</span>
+        <span class="tile__d">AI courses built for your profession: banking, HR, procurement, legal, doctors, programmers and more.</span>
+        <span class="tile__go">Explore training →</span>
+      </a>
+      <a class="tile" href="#datastride" style="--c:#00C8FE">
+        <span class="tile__n">02</span>
+        <span class="tile__t">DataStride</span>
+        <span class="tile__d">Learn generative AI, Python and SQL by doing, right in your browser.</span>
+        <span class="tile__go">See the studio →</span>
+      </a>
+      <a class="tile" href="#consulting" style="--c:#f5efe6">
+        <span class="tile__n">03</span>
+        <span class="tile__t">AI Consulting</span>
+        <span class="tile__d">We build AI coworkers that take on the routine steps of your team's work.</span>
+        <span class="tile__go">Build a coworker →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SWITCHER ============ -->
+<section class="switch" id="switch" style="--c:#ff6a00">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">Meet Marut, our guide</p>
+      <h2 class="h2">One stride.<br /><span class="o">Three ways to put AI to work.</span></h2>
+    </header>
+    <div class="switch__tabs" role="tablist" aria-label="Choose a business">
+      <button role="tab" aria-selected="true" aria-controls="sw-panel" data-i="0" style="--c:#ff6a00">AI Skilling</button>
+      <button role="tab" aria-selected="false" aria-controls="sw-panel" data-i="1" style="--c:#00C8FE">DataStride</button>
+      <button role="tab" aria-selected="false" aria-controls="sw-panel" data-i="2" style="--c:#f5efe6">AI Consulting</button>
+      <span class="switch__ink" aria-hidden="true"></span>
+    </div>
+    <div class="switch__card glass" id="sw-panel" role="tabpanel" aria-live="polite">
+      <div class="switch__art" aria-hidden="true">
+        <div class="switch__glow"></div>
+        <img src="./img/marut-skilling.webp" alt="" class="is-on" data-k="0" width="900" height="918" />
+        <img src="./img/marut-datastride.webp" alt="" data-k="1" width="900" height="918" loading="lazy" />
+        <img src="./img/marut-consulting.webp" alt="" data-k="2" width="900" height="918" loading="lazy" />
+        <div class="switch__wipe"></div>
+      </div>
+      <div class="switch__copy">
+        <p class="switch__n"><span data-f="n">01</span> / 03</p>
+        <h3 class="switch__t" data-f="t">AI Skilling</h3>
+        <p class="switch__s" data-f="s">Profession-specific AI training</p>
+        <p class="switch__d" data-f="d">Hands-on AI courses designed around the real work of each profession, so people use AI on their own tasks from day one.</p>
+        <ul class="switch__list" data-f="l"></ul>
+        <a class="btn btn--accent" data-f="a" href="#skilling">Explore courses →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI SKILLING ============ -->
+<section class="skill" id="skilling">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p class="kicker"><span class="num">01</span> AI Skilling</p>
+        <h2 class="h2">AI training built for <span class="o">your profession.</span></h2>
+      </div>
+      <p class="lede">Generic AI courses teach tools. Ours teach a banker, a recruiter or a doctor how AI fits <i>their</i> day, using examples from their own field. These are a few examples from a much wider corporate catalogue.</p>
+    </header>
+
+    <div class="prof" id="prof">
+      <article class="prof__card" data-tilt><span class="prof__i">₹</span><h3>Banking &amp; Financial Services</h3><p>Credit notes, KYC checks, risk summaries and customer letters with AI.</p></article>
+      <article class="prof__card" data-tilt><span class="prof__i">HR</span><h3>HR &amp; Talent</h3><p>Screening, job descriptions, interview guides and policy answers.</p></article>
+      <article class="prof__card" data-tilt><span class="prof__i">⇄</span><h3>Procurement</h3><p>BOQ analysis, vendor comparison and purchase summaries.</p></article>
+      <article class="prof__card" data-tilt><span class="prof__i">§</span><h3>Legal</h3><p>Contract review, clause comparison and first drafts.</p></article>
+      <article class="prof__card" data-tilt><span class="prof__i">+</span><h3>Doctors &amp; Healthcare</h3><p>Clinical notes, literature summaries and patient communication.</p></article>
+      <article class="prof__card" data-tilt><span class="prof__i">&lt;/&gt;</span><h3>Programmers</h3><p>AI pair-programming, code review, testing and documentation.</p></article>
+    </div>
+    <a class="more" href="#contact">
+      <b>And many more</b>
+      <span class="more__chips"><i>Sales</i><i>Operations</i><i>Finance</i><i>Leadership teams</i><i>Universities</i></span>
+      <span class="more__go">Tell us your function →</span>
+    </a>
+
+    <div class="ws">
+      <div class="ws__stat">
+        <b>2,000+</b>
+        <span>professionals trained in hands-on, in&#8209;person and online workshops</span>
+      </div>
+      <ul class="ws__grid">
+        <li><img src="./img/workshops/finance-leadership.webp" alt="The trainer in front of a large auditorium of finance leaders" loading="lazy" width="526" height="424" /><span>Finance leadership cohort</span></li>
+        <li><img src="./img/workshops/mba-cohort.webp" alt="Students at laptops in a computer lab while the trainer presents" loading="lazy" width="526" height="424" /><span>MBA cohort, hands-on lab</span></li>
+        <li><img src="./img/workshops/corporate-leadership.webp" alt="Leaders at round tables in a ballroom facing a presentation screen" loading="lazy" width="526" height="424" /><span>Corporate leadership programme</span></li>
+        <li><img src="./img/workshops/bank-leadership.webp" alt="Bank leaders around a conference table after a session" loading="lazy" width="526" height="424" /><span>Bank leadership team</span></li>
+        <li><img src="./img/workshops/branch-managers.webp" alt="Branch managers in a group photo in a training room" loading="lazy" width="526" height="424" /><span>Branch managers programme</span></li>
+        <li><img src="./img/workshops/certification-day.webp" alt="Participants receiving certificates at the front of a classroom" loading="lazy" width="526" height="424" /><span>Certification day</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DATASTRIDE ============ -->
+<section class="ds" id="datastride">
+  <div class="ds__bg" aria-hidden="true"><img src="./img/datastride-laptop.webp" alt="" loading="lazy" /></div>
+  <div class="wrap ds__grid">
+    <div class="ds__copy">
+      <p class="kicker kicker--cyan"><span class="num">02</span> DataStride</p>
+      <h2 class="h2">Learn generative AI, Python and SQL, <span class="c">right in your browser.</span></h2>
+      <p class="lede">No installs and no setup. Learners ask in plain English, see the code, run it and check the result, all in one window.</p>
+      <ol class="ds__steps">
+        <li data-s="0" class="is-on"><b>Generative AI</b><span>Ask a question in plain English.</span></li>
+        <li data-s="1"><b>Python</b><span>See and run the code it writes.</span></li>
+        <li data-s="2"><b>SQL</b><span>Query the data and read the answer.</span></li>
+      </ol>
+      <a class="btn btn--cyan" href="https://datastride.oranjestride.com/" target="_blank" rel="noopener">Try DataStride →</a>
+    </div>
+
+    <div class="ds__app" id="dsApp" aria-label="An animated example of a DataStride lesson">
+      <div class="app glass">
+        <div class="app__top"><i></i><i></i><i></i><span>DataStride · Practice studio</span></div>
+        <div class="app__tabs"><span class="is-on" data-t="0">Generative AI</span><span data-t="1">Python</span><span data-t="2">SQL</span></div>
+        <div class="app__body">
+          <div class="app__pane is-on" data-p="0">
+            <p class="app__label">Your question</p>
+            <div class="app__prompt"><span class="type" data-text="Which 5 branches grew their loan book fastest this year?"></span><i class="caret"></i></div>
+            <p class="app__label">AI</p>
+            <div class="app__ai"><span class="type" data-text="I'll compare each branch's loans this year with last year, then rank them. Here's the Python."></span></div>
+          </div>
+          <div class="app__pane" data-p="1">
+<pre class="code"><code><span class="type" data-text="import pandas as pd
+
+loans = pd.read_csv(&quot;branch_loans.csv&quot;)
+growth = (loans[&quot;loans_2026&quot;] / loans[&quot;loans_2025&quot;] - 1) * 100
+loans[&quot;growth_pct&quot;] = growth.round(1)
+top5 = loans.nlargest(5, &quot;growth_pct&quot;)
+print(top5[[&quot;branch&quot;, &quot;growth_pct&quot;]])"></span></code></pre>
+          </div>
+          <div class="app__pane" data-p="2">
+<pre class="code"><code><span class="type" data-text="SELECT branch,
+       ROUND((loans_2026 / loans_2025 - 1) * 100, 1) AS growth_pct
+FROM branch_loans
+ORDER BY growth_pct DESC
+LIMIT 5;"></span></code></pre>
+            <table class="app__table">
+              <thead><tr><th>branch</th><th>growth_pct</th></tr></thead>
+              <tbody>
+                <tr><td>Branch 14</td><td>31.4</td></tr><tr><td>Branch 03</td><td>27.9</td></tr><tr><td>Branch 22</td><td>24.6</td></tr><tr><td>Branch 08</td><td>21.2</td></tr><tr><td>Branch 17</td><td>19.8</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="app__foot"><span class="app__bar"><i></i></span><span class="app__status">Sample data</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI COWORKER STACK (signature) ============ -->
+<section class="stack" id="consulting">
+  <div class="stack__pin">
+    <div class="stack__floor" aria-hidden="true"></div>
+    <canvas class="stack__gl" aria-hidden="true"></canvas>
+    <img class="stack__fallback" src="./img/coworker-exploded.webp" alt="An AI coworker shown as four glass layers stacked on an orange beam of light" />
+    <div class="stack__head">
+      <p class="kicker kicker--cream"><span class="num">03</span> AI Consulting</p>
+      <h2 class="h2">What is an <span class="o">AI coworker?</span></h2>
+      <p class="stack__sub">Four layers, in plain words. Scroll to open it up.</p>
+    </div>
+    <ol class="stack__caps">
+      <li class="cap" data-l="0"><span class="cap__n">Layer 01</span><b>The workspace</b><span class="cap__d">Works where your team already works.</span></li>
+      <li class="cap" data-l="1"><span class="cap__n">Layer 02</span><b>The workflow engine</b><span class="cap__d">Runs the steps for you: KYC to loan approval, screening to job posting.</span></li>
+      <li class="cap" data-l="2"><span class="cap__n">Layer 03</span><b>The knowledge core</b><span class="cap__d">Built on your approved policies, templates and documents.</span></li>
+      <li class="cap" data-l="3"><span class="cap__n">Layer 04</span><b>The secure data foundation</b><span class="cap__d">Sits on your secure data, with access you control.</span></li>
+    </ol>
+    <svg class="stack__lines" aria-hidden="true"></svg>
+    <div class="stack__end"><a class="btn btn--orange" href="#contact">Build your AI coworker →</a></div>
+    <div class="stack__progress" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<!-- ============ COWORKERS WE BUILD ============ -->
+<section class="cw" id="coworkers">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p class="kicker kicker--cream">AI coworkers we build</p>
+        <h2 class="h2">From the first step <span class="o">to the finished job.</span></h2>
+      </div>
+      <p class="lede">Each coworker is engineered around one team's workflow, its rules and its documents. Four examples:</p>
+    </header>
+    <div class="cw__grid">
+      <article class="flow glass" style="--c:#ff6a00">
+        <p class="flow__k">HR</p>
+        <h3>Screening to job posting</h3>
+        <ol class="flow__steps"><li>Screen CVs</li><li>Shortlist</li><li>Draft the job post</li><li>Post on hiring platforms</li></ol>
+      </article>
+      <article class="flow glass" style="--c:#ff8a33">
+        <p class="flow__k">Bank credit</p>
+        <h3>KYC to loan approval</h3>
+        <ol class="flow__steps"><li>Check KYC</li><li>Read financials</li><li>Draft credit note</li><li>Ready for approval</li></ol>
+      </article>
+      <article class="flow glass" style="--c:#00C8FE">
+        <p class="flow__k">Procurement</p>
+        <h3>BOQ number crunching</h3>
+        <ol class="flow__steps"><li>Read the BOQ</li><li>Compare vendor rates</li><li>Crunch the numbers</li><li>Summarise the best option</li></ol>
+      </article>
+      <article class="flow glass" style="--c:#f5efe6">
+        <p class="flow__k">Legal</p>
+        <h3>Contracts, standardised</h3>
+        <ol class="flow__steps"><li>Read the contract</li><li>Match approved templates</li><li>Flag deviations</li><li>Standard draft</li></ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="ind" aria-label="Industries we work with">
+  <p class="ind__k">Industries we work with</p>
+  <div class="ind__track">
+    <div class="ind__row">
+      <span>Banking</span><span>Financial services</span><span>Insurance</span><span>IT</span><span>Universities</span><span>Legal</span><span>Procurement</span><span>HR</span><span>Not-for-profit</span>
+      <span aria-hidden="true">Banking</span><span aria-hidden="true">Financial services</span><span aria-hidden="true">Insurance</span><span aria-hidden="true">IT</span><span aria-hidden="true">Universities</span><span aria-hidden="true">Legal</span><span aria-hidden="true">Procurement</span><span aria-hidden="true">HR</span><span aria-hidden="true">Not-for-profit</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AWARD ============ -->
+<section class="award" id="award">
+  <div class="wrap award__grid">
+    <div class="award__media">
+      <button class="award__photo" type="button" data-zoom="./img/award-ceremony.webp" data-alt="OranjeStride receiving the World AI Summit 2026 award on stage in Bengaluru">
+        <img src="./img/award-ceremony.webp" alt="OranjeStride receiving the World AI Summit 2026 award on stage in Bengaluru" loading="lazy" width="1400" height="1050" />
+        <span class="award__tag">Award ceremony, Bengaluru</span>
+      </button>
+      <button class="award__cert" type="button" data-zoom="./img/award-certificate.webp" data-alt="World AI Summit 2026 certificate for AI-Driven Talent Development Excellence awarded to OranjeStride Consultancy Pvt. Ltd.">
+        <img src="./img/award-certificate.webp" alt="World AI Summit 2026 certificate" loading="lazy" width="760" height="1065" />
+      </button>
+    </div>
+    <div class="award__copy">
+      <p class="kicker">Recognition</p>
+      <h2 class="h2">World AI Summit 2026 <span class="o">award winner.</span></h2>
+      <p class="lede">OranjeStride received the award for <b>AI-Driven Talent Development Excellence</b> at the World AI Summit 2026 in Bengaluru.</p>
+      <div class="award__links">
+        <button class="btn btn--orange" type="button" data-zoom="./img/award-ceremony.webp" data-alt="OranjeStride receiving the World AI Summit 2026 award on stage in Bengaluru">View award photo</button>
+        <button class="btn btn--ghost" type="button" data-zoom="./img/award-certificate.webp" data-alt="World AI Summit 2026 certificate for AI-Driven Talent Development Excellence awarded to OranjeStride Consultancy Pvt. Ltd.">View certificate</button>
+      </div>
+      <dl class="award__meta">
+        <div><dt>Category</dt><dd>AI-Driven Talent Development Excellence</dd></div>
+        <div><dt>Event</dt><dd>World AI Summit 2026, Bengaluru, 14&ndash;15 October</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__copy">
+      <p class="kicker">About us</p>
+      <h2 class="h2">Founder-led. <span class="o">Built on real work.</span></h2>
+      <p class="lede">OranjeStride Consultancy Pvt. Ltd. is a DPIIT-recognised startup in New Delhi. We started in the training room, teaching professionals to use AI on their own work, and grew into three businesses that share one goal: AI that people actually use at work.</p>
+      <ul class="about__facts">
+        <li><b>New Delhi</b><span>where we're based</span></li>
+        <li><b>DPIIT</b><span>recognised startup</span></li>
+        <li><b>Founder-led</b><span>programmes designed by the founder, delivered with experienced faculty</span></li>
+      </ul>
+    </div>
+    <article class="founder glass">
+      <div class="founder__top">
+        <img class="founder__photo" src="./img/founder.webp" alt="Varunn Kaushik, founder of OranjeStride" width="480" height="480" loading="lazy" />
+        <div><h3>Varunn Kaushik</h3><p>Founder and Director</p></div>
+      </div>
+      <p class="founder__line">AI and data science leader, researcher and teacher.</p>
+      <p class="founder__bio">Varunn has spent 15+ years building data science and AI for banks, insurers and consulting firms, including Royal Bank of Scotland, Bank of America and Accenture. At EXL he led generative AI research and development, including a patent-pending tool that converts SAS code to Python. He designs and delivers OranjeStride's programmes himself, alongside experienced faculty.</p>
+      <ul class="founder__tags"><li>PhD candidate, IIFT</li><li>MBA, University of Delhi</li><li>B.E., Delhi College of Engineering</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ FINALE: Marut arrives ============ -->
+<section class="finale" id="finale" aria-label="Ready to stride">
+  <div class="wrap">
+    <div class="portal">
+      <video class="portal__v" muted playsinline preload="none" poster="./img/marut-portal-poster.webp" aria-label="Marut, the OranjeStride mascot, flies through a portal of light and lands, ready to work">
+        <source src="./video/marut-portal.mp4" type="video/mp4" />
+      </video>
+      <div class="portal__copy">
+        <p class="kicker">Your next stride</p>
+        <h2 class="h2">Ready when <span class="o">your team is.</span></h2>
+        <p class="lede">Start with one course, one DataStride cohort or one AI coworker.</p>
+        <div class="portal__cta"><a class="btn btn--orange" href="#contact">Talk to an expert &rarr;</a><a class="btn btn--ghost" href="https://datastride.oranjestride.com/" target="_blank" rel="noopener">Open DataStride &#8599;</a></div>
+      </div>
+      <button class="portal__replay" type="button" aria-label="Play Marut's arrival again">&#8635; Replay</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__copy">
+      <p class="kicker">Talk to an expert</p>
+      <h2 class="h2">Train your team. <span class="o">Or build your AI coworker.</span></h2>
+      <p class="lede">Tell us what you have in mind. We'll reply with a clear next step.</p>
+      <ul class="contact__info">
+        <li><span>Phone</span><a href="tel:+919311790400">+91 93117 90400</a></li>
+        <li><span>Email</span><a href="mailto:contactus@oranjestride.com">contactus@oranjestride.com</a></li>
+        <li><span>Office</span>Safdarjung Enclave, New Delhi</li>
+      </ul>
+    </div>
+    <form class="form glass" action="https://formspree.io/f/mjgaovpl" method="POST">
+      <label>Full name<input name="name" autocomplete="name" required placeholder="Your name" /></label>
+      <label>Organisation<input name="organisation" autocomplete="organization" placeholder="Company or university" /></label>
+      <label class="wide">Work email<input name="email" type="email" autocomplete="email" required placeholder="you@company.com" /></label>
+      <fieldset class="wide form__pick">
+        <legend>I'm interested in</legend>
+        <label><input type="radio" name="enquiry_type" value="AI Skilling - training for a team" checked /><span style="--c:#ff6a00">AI Skilling</span></label>
+        <label><input type="radio" name="enquiry_type" value="DataStride - a learning cohort" /><span style="--c:#00C8FE">DataStride</span></label>
+        <label><input type="radio" name="enquiry_type" value="AI Consulting - an AI coworker" /><span style="--c:#f5efe6">AI Consulting</span></label>
+        <label><input type="radio" name="enquiry_type" value="Not sure yet" /><span style="--c:#98a4b4">Not sure yet</span></label>
+      </fieldset>
+      <label class="wide">Message<textarea name="message" rows="4" placeholder="Team size, function and what you'd like AI to help with"></textarea></label>
+      <div class="wide form__send"><button class="btn btn--orange" type="submit">Send enquiry →</button><p class="form__msg" role="status"></p></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <img src="./img/logo-cream.webp" alt="OranjeStride" width="130" height="38" loading="lazy" />
+    <p>OranjeStride Consultancy Pvt. Ltd. · New Delhi · DPIIT-recognised startup</p>
+    <p><a href="https://datastride.oranjestride.com/" target="_blank" rel="noopener">DataStride</a> · <a href="./privacy.html">Privacy</a> · <a href="https://www.linkedin.com/company/oranjestride/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </div>
+</footer>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged image" hidden>
+  <button class="zoom__x" type="button" aria-label="Close">&times;</button>
+  <img alt="" />
+</div>
+
 </body>
 </html>
